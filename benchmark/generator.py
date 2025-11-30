@@ -23,12 +23,12 @@ def main():
         (10,        50),  # Small test case 
         (50,        200),  # Slightly larger test case 
         (200,       500),  # Medium test case 
+        (500,       1000),  # Large scale test case 
         (1000,      2000),  # Larger test case 
         (5000,      10000),  # Even larger test case 
-        (20000,     20000),  # Large test case with equal N and D 
-        (50000,     500000),  # Large scale test case 
-        (80000,     800000),  # Very large test case 
-        (90000,     900000),  # Near maximum test case 
+        (10000,     20000),  # Very large test case 
+        (20000,     100000),  # Extreme Large test case
+        (50000,     500000),  # Near maximum test case 
         (100000,    1000000),  # Maximum scale test case 
     ]
     for idx, (N, D) in enumerate(test_settings):  # Iterates through each test setting 
